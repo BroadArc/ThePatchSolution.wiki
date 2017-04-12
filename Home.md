@@ -13,8 +13,8 @@ As these scripts use free tools, and in order to help companies and individuals 
 * Automated 
 * Control when each computer starts patching and reboots 
 * Configure Patch Schedules 
-* Examples: Every day at 00:30 
-* Monday, Wednesday, Saturday at 22:00 
+** Examples: Every day at 00:30 
+** Monday, Wednesday, Saturday at 22:00 
 
 * Central Reporting (Only if WSUS is used) 
 * Creates an Excel sheet with all outstanding updates/computers 
@@ -22,10 +22,10 @@ As these scripts use free tools, and in order to help companies and individuals 
 * An email is sent a day before showing machines that will be patched 
 * Ability test servers in Maintenance Mode 
 * Requirements Active Directory 
-* Computer has Access to Microsoft Windows Update
+** Computer has Access to Microsoft Windows Update
   or 
-* Access corporate WSUS 2012R2 (Free/Preferred) 
+** Access corporate WSUS 2012R2 (Free/Preferred) 
 
-* Computer is a member of Active Directory 
-* PowerShell (v3+ Preferred) 
+** Computer is a member of Active Directory 
+** PowerShell (v3+ Preferred) 
 
