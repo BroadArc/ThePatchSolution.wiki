@@ -22,10 +22,9 @@ As these scripts use free tools, and in order to help companies and individuals 
 * An email is sent a day before showing machines that will be patched 
 * Ability test servers in Maintenance Mode 
 * Requirements Active Directory 
-** Computer has Access to Microsoft Windows Update
+* Computer has Access to Microsoft Windows Update
   or 
-** Access corporate WSUS 2012R2 (Free/Preferred) 
-
-** Computer is a member of Active Directory 
-** PowerShell (v3+ Preferred) 
+* Access corporate WSUS 2012R2 (Free/Preferred) 
+* Computer is a member of Active Directory 
+* PowerShell (v3+ Preferred) 
 
